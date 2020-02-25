@@ -25,6 +25,7 @@ Good system software needs a proper documentation! That is why we are starting t
     }'
     ```
 
+    You can also use [Insomnia](https://insomnia.rest) to manage your mail server more easily.
 * **How to add DKIM keys?**
   - For your first domain (the one in `MAIL_DOMAIN` environment variable) there exists already a DKIM key.
     But if you want to add another DKIM key, for another domain, you can use a convenience script in the
